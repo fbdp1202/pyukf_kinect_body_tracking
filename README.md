@@ -1,3 +1,5 @@
+
+
 # PyUKF Kinect Body Tracking
 
 - This project aims to compenate **skeleton data** using **Unscented Kalman Filter(UKF)**.
@@ -84,7 +86,7 @@ python test.py jiwon *
 - **Example code** `(persone_name="jiwon", pose_mode="crossing_arms_30sec", model="ukf")`
 
 ```python
-test_skeleton_filter("jiwon", "crossing_arms_30sec", test_num=10, cbr_num=10, "ukf")
+test_skeleton_filter("jiwon", "crossing_arms_30sec", test_num=10, cbr_num=10, model="ukf")
 ```
 
 ### Display Skeleton data
@@ -136,4 +138,3 @@ test_skeleton_filter("jiwon", "crossing_arms_30sec", test_num=10, cbr_num=10, "u
 # Reference
 
 [Kinematic Data Filtering with Unscented Kalman Filter](https://fenix.tecnico.ulisboa.pt/downloadFile/1689244997258111/mgoulao_paper.pdf)
-
